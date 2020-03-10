@@ -14,6 +14,7 @@
 - Minimalist web interface for partner museums to upload paitings' information
 
 # Model
-- Test hypotheses in Python and implement the most suitable solution in C++
+- Test hypotheses in Python
+- Implement a service for querying and retraining the model
 - Use Tensorflow to ease this process
 - Our initial plan involves implementing and training an autoencoder based on CNNs for reverse image search
