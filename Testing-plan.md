@@ -10,6 +10,9 @@ Implement continous integration and smoke tests for all components
 - Unit tests
 - Database tests
 - Load testing
+### Partners platform
+- Test primitives
+- Use Playwright to automate functional testing
 
 # Model
 - Model size and performance benchmarks
