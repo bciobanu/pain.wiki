@@ -3,6 +3,7 @@
 - Implemented in Swift
 - Rectangle detection (computer vision) will be handled client-side
 - Prints painting information once acquired from the server
+- Text to speech for accessibility
 
 # Server
 - Implemented in Elixir
