@@ -8,7 +8,7 @@ The encoder is built from 6 convolutional layers with kernel dimensions (size x 
 
 ![Untitled Diagram(2)](https://user-images.githubusercontent.com/25281979/84833422-f185f780-b037-11ea-98aa-bcf164a05b84.png)
 
-We split the dataset in training and validation sets. Normalization was applied on each image by resizing and cropping to 256x256 pixels and applying standardization technique on intensity values.
+We split the dataset into training and validation sets. Normalization was applied on each image by resizing and cropping to 256x256 pixels and applying standardization technique on intensity values.
 
 The dataset we used is the Best Artworks of All Time Dataset available online. We used Mean Squared Error for the loss function to determine the difference from the original image to the decoded one. For training we used Adam optimizer with learning rate = 1e-2 and weight decay = 1e-4; mini-batches of size 16. The total numbers of epochs was set to 12k, we selected the model which performed best on the validation set.
 
