@@ -14,7 +14,7 @@ The dataset we used is the Best Artworks of All Time Dataset available online. W
 
 ## Predictor
 
-For prediction, for each painting in the database, the embedding vector is computed, L2-normalized and stored in a KD-Tree. For a photo of a painting submitted by the user, we employ the next strategy: normalize the image, compute embedding vector, find top n closest images from the database using the KD-Tree.
+For prediction, for each painting in the database, the embedding vector is computed, L2-normalized and stored in a KD-Tree. The KD-Trees are based on Spotify's Annoy implementation. For a photo of a painting submitted by the user, we employ the next strategy: normalize the image, compute embedding vector, find top n closest images from the database using the KD-Tree.
 
 For prediction accuracy we used a backup encoder based on the pretrained version of AlexNet. The embedding is computed by taking the values from the penultimate fully-connected layer of AlexNet, the intuition being that this layer better encapsulates general features of images, rather than task specific ones.
 
