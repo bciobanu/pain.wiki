@@ -6,7 +6,7 @@ We used the pytorch library to implement a convolutional autoencoder. This archi
 
 The encoder is built from 6 convolutional layers with kernel dimensions (size x out-channels): 3x16, 3x32, 3x64, 3x128, 3x256, 3x512. The decoder is built symmetrically using the same dimensions, in reverse order, for 6 inverse convolutional layers. We used inplace ReLU activation for every layer.
 
-![pain_model](https://user-images.githubusercontent.com/25281979/84828070-1f663e80-b02e-11ea-821c-dbbc6c173842.png)
+![Untitled Diagram(2)](https://user-images.githubusercontent.com/25281979/84833422-f185f780-b037-11ea-98aa-bcf164a05b84.png)
 
 We split the dataset in training and validation sets. Normalization was applied on each image by resizing and cropping to 256x256 pixels and applying standardization technique on intensity values.
 
