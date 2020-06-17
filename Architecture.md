@@ -5,4 +5,4 @@
 ![UML-Sequence-User](https://user-images.githubusercontent.com/28265601/84913542-563a6400-b0c3-11ea-8450-d0c15705f650.png)
 
 ## Museum manager sequence diagram
-![UML-Sequence-Museum](https://user-images.githubusercontent.com/28265601/77473751-953b7f00-6e1e-11ea-833b-8d637c90feef.PNG)
+![UML-Sequence-Museum](https://user-images.githubusercontent.com/28265601/84914572-6acb2c00-b0c4-11ea-9e55-955140038163.png)
